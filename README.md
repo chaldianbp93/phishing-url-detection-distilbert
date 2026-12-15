@@ -14,7 +14,7 @@ This repository contains the experiment notebooks for my undergraduate thesis. T
 ### Repository contents
 | File | Description |
 |---|---|
-| `DistilBERT_PhisingURL_.ipynb` | Exploratory data analysis, DistilBERT training, evaluation, and inference demo |
+| `DistilBERT_PhishingURL_.ipynb` | Exploratory data analysis, DistilBERT training, evaluation, and inference demo |
 | `Komparasi_URL_DistilBERT_LogReg_LinearSVM.ipynb` | Comparison of DistilBERT vs Logistic Regression vs Linear SVM (metrics, confusion matrices, inference time) |
 
 ### Dataset
@@ -76,7 +76,7 @@ Repositori ini berisi notebook eksperimen skripsi saya. Model utamanya adalah **
 ### Isi Repositori
 | File | Keterangan |
 |---|---|
-| `DistilBERT_PhisingURL_.ipynb` | Analisis data eksploratif, pelatihan DistilBERT, evaluasi, dan demo inferensi |
+| `DistilBERT_PhishingURL_.ipynb` | Analisis data eksploratif, pelatihan DistilBERT, evaluasi, dan demo inferensi |
 | `Komparasi_URL_DistilBERT_LogReg_LinearSVM.ipynb` | Perbandingan DistilBERT, Regresi Logistik, dan Linear SVM (metrik, confusion matrix, waktu inferensi) |
 
 ### Dataset
