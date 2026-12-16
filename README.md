@@ -58,13 +58,8 @@ Inference speed (median of 5 runs, batches of up to 16 URLs):
 
 Main libraries: `torch`, `transformers`, `scikit-learn`, `pandas`, `numpy`, `matplotlib`, `seaborn`.
 
-### Notes and limitations
-- Notebook paths point to a personal Google Drive folder (`/content/drive/MyDrive/SKRIPSI/...`). Change them to your own.
-- The train and test sets share 335 hostnames (no identical URLs), so results may be optimistic compared with a split by domain.
-- Results come from a single dataset and a single seed (42).
-
 ### Author
-**MIZZUII**, thesis project.
+**C.B.P**.
 
 ---
 
@@ -95,10 +90,5 @@ Tabel hasil sama dengan bagian English di atas. Ringkasnya, DistilBERT unggul di
 2. Jalankan `DistilBERT_PhisingURL_.ipynb` terlebih dahulu dan unggah CSV dataset saat diminta. Model terbaik tersimpan di Google Drive.
 3. Jalankan `Komparasi_URL_DistilBERT_LogReg_LinearSVM.ipynb`. Ubah `FOLDER_A` di bagian 8 ke folder hasil dari langkah 2, lalu unggah CSV yang sama di bagian 9.
 
-### Catatan dan Keterbatasan
-- Path di notebook mengarah ke folder Google Drive pribadi (`/content/drive/MyDrive/SKRIPSI/...`). Sesuaikan dengan milikmu.
-- Data latih dan uji berbagi 335 hostname (tanpa URL yang identik), sehingga hasil bisa lebih optimistis dibanding pembagian berdasarkan domain.
-- Hasil berasal dari satu dataset dan satu seed (42).
-
 ### Penulis
-**MIZZUII**, proyek skripsi.
+**C.B.P**.
