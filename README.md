@@ -15,7 +15,7 @@ This repository contains the experiment notebooks for my undergraduate thesis. T
 | File | Description |
 |---|---|
 | `DistilBERT_PhishingURL_.ipynb` | Exploratory data analysis, DistilBERT training, evaluation, and inference demo |
-| `Komparasi_URL_DistilBERT_LogReg_LinearSVM.ipynb` | Comparison of DistilBERT vs Logistic Regression vs Linear SVM (metrics, confusion matrices, inference time) |
+| `Komparasi_URL_DistilBERT_LogReg_LinearSVM_.ipynb` | Comparison of DistilBERT vs Logistic Regression vs Linear SVM (metrics, confusion matrices, inference time) |
 
 ### Dataset
 - File: `dataset_B_05_2020.csv` (not included in this repo)
@@ -54,7 +54,7 @@ Inference speed (median of 5 runs, batches of up to 16 URLs):
 ### How to run
 1. Open the notebooks in [Google Colab](https://colab.research.google.com/) and select a **GPU runtime (T4)**.
 2. Run `DistilBERT_PhisingURL_.ipynb` first. Upload the dataset CSV when prompted. The best model is saved to Google Drive.
-3. Run `Komparasi_URL_DistilBERT_LogReg_LinearSVM.ipynb`. Set `FOLDER_A` in section 8 to the result folder created in step 2, then upload the same CSV in section 9.
+3. Run `Komparasi_URL_DistilBERT_LogReg_LinearSVM_.ipynb`. Set `FOLDER_A` in section 8 to the result folder created in step 2, then upload the same CSV in section 9
 
 Main libraries: `torch`, `transformers`, `scikit-learn`, `pandas`, `numpy`, `matplotlib`, `seaborn`.
 
@@ -72,7 +72,7 @@ Repositori ini berisi notebook eksperimen skripsi saya. Model utamanya adalah **
 | File | Keterangan |
 |---|---|
 | `DistilBERT_PhishingURL_.ipynb` | Analisis data eksploratif, pelatihan DistilBERT, evaluasi, dan demo inferensi |
-| `Komparasi_URL_DistilBERT_LogReg_LinearSVM.ipynb` | Perbandingan DistilBERT, Regresi Logistik, dan Linear SVM (metrik, confusion matrix, waktu inferensi) |
+| `Komparasi_URL_DistilBERT_LogReg_LinearSVM_.ipynb` | Perbandingan DistilBERT, Regresi Logistik, dan Linear SVM (metrik, confusion matrix, waktu inferensi) |
 
 ### Dataset
 - File: `dataset_B_05_2020.csv` (tidak disertakan di repo ini)
@@ -88,7 +88,7 @@ Tabel hasil sama dengan bagian English di atas. Ringkasnya, DistilBERT unggul di
 ### Cara Menjalankan
 1. Buka notebook di [Google Colab](https://colab.research.google.com/) dan pilih runtime **GPU (T4)**.
 2. Jalankan `DistilBERT_PhisingURL_.ipynb` terlebih dahulu dan unggah CSV dataset saat diminta. Model terbaik tersimpan di Google Drive.
-3. Jalankan `Komparasi_URL_DistilBERT_LogReg_LinearSVM.ipynb`. Ubah `FOLDER_A` di bagian 8 ke folder hasil dari langkah 2, lalu unggah CSV yang sama di bagian 9.
+3. Jalankan `Komparasi_URL_DistilBERT_LogReg_LinearSVM_.ipynb`. Ubah `FOLDER_A` di bagian 8 ke folder hasil dari langkah 2, lalu unggah CSV yang sama di bagian 9.
 
 ### Penulis
 **C.B.P**.
